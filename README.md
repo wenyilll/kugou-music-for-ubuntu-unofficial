@@ -1,4 +1,5 @@
-# Kugou Music Wine for Ubuntu
+# 酷狗音乐ubuntu版
+## Kugou Music Wine for Ubuntu
 
 > 非官方社区项目。本项目与酷狗音乐及广州酷狗计算机科技有限公司无隶属、授权或背书关系。
 
