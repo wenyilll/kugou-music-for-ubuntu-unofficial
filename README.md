@@ -8,7 +8,7 @@
 
 ## 文档
 
-- [完整安装与适配原理](KUGOU_UBUNTU_PORTING_GUIDE.zh-CN.md)
+- [完整安装与适配原理](酷狗音乐ubuntu化步骤%20%20KUGOU_UBUNTU_PORTING_GUIDE.zh-CN.md)
 - [免责声明](DISCLAIMER.md)
 
 ## 下载
