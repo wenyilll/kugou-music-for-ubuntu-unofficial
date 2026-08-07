@@ -8,6 +8,8 @@
 
 关键词：酷狗音乐、Ubuntu、Linux、Wine、Debian、deb 安装包、中文音乐播放器。
 
+常用搜索名称：酷狗音乐ubuntu、酷狗ubuntu、Kugou Music Ubuntu。
+
 ## 文档
 
 - [完整安装与适配原理](KUGOU_UBUNTU_PORTING_GUIDE.zh-CN.md)
